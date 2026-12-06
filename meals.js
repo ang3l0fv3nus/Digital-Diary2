@@ -31,18 +31,10 @@ function displayMeals() {
         const title = document.createElement("h3");
         title.textContent = `♡ ${entry.date}`;
 
-        const breakfastText = document.createElement("p");
-        breakfastText.textContent = `🍳 Breakfast: ${entry.breakfast || "Not recorded"}`;
-
-        const lunchText = document.createElement("p");
-        lunchText.textContent = `🥪 Lunch: ${entry.lunch || "Not recorded"}`;
-
-        const dinnerText = document.createElement("p");
-        dinnerText.textContent = `🍰 Dinner: ${entry.dinner || "Not recorded"}`;
-
-        const snacksText = document.createElement("p");
-        snacksText.textContent = `🍓 Snacks: ${entry.snacks || "Not recorded"}`;
-
+        breakfastText.textContent = `Breakfast 🍳: ${entry.breakfast || "Not recorded"}`;
+lunchText.textContent = `Lunch 🥪: ${entry.lunch || "Not recorded"}`;
+dinnerText.textContent = `Dinner 🍰: ${entry.dinner || "Not recorded"}`;
+snacksText.textContent = `Snacks 🍓: ${entry.snacks || "Not recorded"}`;
         const notesText = document.createElement("p");
         notesText.textContent = `♡ Notes: ${entry.notes || "None"}`;
 
