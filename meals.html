@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meal Journal ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="homepage meals-page">
+
+        <header class="welcome">
+            <div class="title-tape pink-tape">
+                My Meal Journal
+            </div>
+        </header>
+
+        <section class="meal-section">
+
+            <h2>Today's Food Journal ♡</h2>
+
+            <input type="date" id="mealDate">
+
+            <h3>Breakfast 🍳</h3>
+            <textarea id="breakfast" placeholder="What did you have?"></textarea>
+
+            <h3>Lunch 🥪</h3>
+            <textarea id="lunch" placeholder="What did you have?"></textarea>
+
+            <h3>Dinner 🍰</h3>
+            <textarea id="dinner" placeholder="What did you have?"></textarea>
+
+            <h3>Snacks 🍓</h3>
+            <textarea id="snacks" placeholder="Anything else?"></textarea>
+
+            <h3>Little Notes ♡</h3>
+            <textarea id="mealNotes" placeholder="Anything you'd like to remember?"></textarea>
+
+            <button type="button" id="saveMeal">Save Entry</button>
+
+        </section>
+
+        <section class="previous-meals">
+
+            <h2>Previous Entries ♡</h2>
+
+            <div id="mealHistory"></div>
+
+        </section>
+
+        <a href="index.html" class="menu-tape green-tape">
+            ← Back Home
+        </a>
+
+    </main>
+
+    <script src="meals.js" defer></script>
+
+</body>
+</html>
