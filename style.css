@@ -345,3 +345,52 @@ body {
     text-align: center;
     margin: 35px auto;
 }
+
+/* MEAL TRACKER */
+
+.meal-section {
+    text-align: center;
+    margin: 35px auto;
+    max-width: 550px;
+}
+
+.meal-section textarea {
+    display: block;
+    width: 90%;
+    height: 75px;
+    margin: 10px auto 20px;
+    padding: 10px;
+    resize: vertical;
+    box-sizing: border-box;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    color: #70544f;
+    background: #fffaf5;
+    border: 1px solid #d9b9b2;
+}
+
+#mealDate {
+    padding: 10px;
+    font-family: 'Cormorant Garamond', serif;
+    background: #fffaf5;
+    border: 1px solid #d9b9b2;
+    color: #70544f;
+}
+
+#saveMeal {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 25px;
+    background: #d9b9b2;
+    border: none;
+    border-radius: 6px;
+    color: #fffaf5;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.previous-meals {
+    text-align: center;
+    margin: 35px auto;
+}
