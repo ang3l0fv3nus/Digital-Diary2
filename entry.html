@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Diary Entries ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="homepage entry-page">
+
+        <header class="welcome">
+            <div class="title-tape green-tape">
+                My Diary Entries
+            </div>
+        </header>
+
+        <section class="entry-section">
+
+            <h2>Dear Diary... ♡</h2>
+
+            <input type="date" id="entryDate">
+
+            <input
+                type="text"
+                id="entryTitle"
+                placeholder="Give your entry a title..."
+            >
+
+            <textarea
+                id="entryContent"
+                placeholder="Dear diary, today..."
+            ></textarea>
+
+            <button type="button" id="saveEntry">
+                Save Entry ♡
+            </button>
+
+        </section>
+
+        <section class="previous-entries">
+
+            <h2>My Previous Entries ♡</h2>
+
+            <div id="entryHistory"></div>
+
+        </section>
+
+        <a href="index.html" class="menu-tape pink-tape">
+            ← Back Home
+        </a>
+
+    </main>
+
+    <script src="entry.js" defer></script>
+
+</body>
+</html>
