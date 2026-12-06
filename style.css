@@ -257,7 +257,7 @@ body {
 /* LACE BORDER */
 
 .bottom-decoration {
-    background-image: url("images/lace2.png");
+    background-image: url("images/lace1.png");
     background-repeat: repeat-x;
     background-position: bottom center;
     background-size: auto 85px;
