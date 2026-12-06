@@ -253,3 +253,15 @@ body {
     border-radius: 50%;
     box-shadow: 2px 3px 5px #00000012;
 }
+
+/* LACE BORDER */
+
+.bottom-decoration {
+    background-image: url("images/lace2.png");
+    background-repeat: repeat-x;
+    background-position: bottom center;
+    background-size: auto 85px;
+    height: 85px;
+    background-color: transparent;
+    border-radius: 0;
+}
