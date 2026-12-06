@@ -234,6 +234,12 @@ body {
     text-align: center;
     margin: 35px auto;
     max-width: 550px;
+    color: #718568;
+}
+
+.mood-section h2,
+.mood-section h3 {
+    color: #718568;
 }
 
 .mood-options {
@@ -254,58 +260,95 @@ body {
 .mood-options span {
     display: block;
     padding: 12px;
-    background: #f5e6e4;
-    border: 1px solid #d9b9b2;
-    border-radius: 8px;
+    background: #fffaf5;
+    border: 1px solid #a1b18b;
+    border-radius: 5px;
     font-family: 'Cormorant Garamond', serif;
     font-size: 18px;
+    color: #718568;
 }
 
 .mood-options input:checked + span {
-    background: #d9b9b2;
-    border: 2px solid #a77d75;
+    background: #d9dfb9;
+    border: 2px solid #718568;
 }
 
 #moodDate,
 #moodNote {
     font-family: 'Cormorant Garamond', serif;
     padding: 10px;
-    border: 1px solid #d9b9b2;
+    border: 1px solid #a1b18b;
     background: #fffaf5;
-    color: #70544f;
+    color: #718568;
+}
+
+#moodDate {
+    border-radius: 5px;
 }
 
 #moodNote {
     width: 90%;
     height: 110px;
     resize: vertical;
+    display: block;
+    margin: 15px auto;
+}
+
+#moodNote::placeholder {
+    color: #a1b18b;
 }
 
 #saveMood {
     display: block;
     margin: 15px auto;
     padding: 10px 25px;
-    background: #d9b9b2;
-    border: none;
-    border-radius: 6px;
-    color: #fffaf5;
+    background: #a1b18b;
+    border: 1px solid #718568;
+    border-radius: 5px;
+    color: white;
     font-family: 'Cormorant Garamond', serif;
     font-size: 17px;
     cursor: pointer;
 }
 
+#saveMood:hover {
+    background: #718568;
+}
+
 .mood-card {
     background: #fffaf5;
-    border: 1px solid #d9b9b2;
+    border: 1px solid #a1b18b;
     padding: 15px;
     margin: 15px auto;
     max-width: 450px;
     text-align: left;
+    color: #718568;
+}
+
+.mood-card h3,
+.mood-card p {
+    color: #718568;
 }
 
 .previous-moods {
     text-align: center;
     margin: 35px auto;
+    color: #718568;
+}
+
+.previous-moods h2 {
+    color: #718568;
+}
+
+.previous-moods .mood-card {
+    background: #fffaf5;
+    border: 1px solid #d9dfb9;
+    color: #718568;
+}
+
+.previous-moods .mood-card h3,
+.previous-moods .mood-card p {
+    color: #718568;
 }
 
 /* =========================
