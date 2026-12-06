@@ -394,3 +394,15 @@ body {
     text-align: center;
     margin: 35px auto;
 }
+.meal-section,
+.previous-meals {
+    color: #718568;
+}
+
+.meal-section textarea {
+    color: #718568;
+}
+
+.meal-card {
+    color: #718568;
+}
