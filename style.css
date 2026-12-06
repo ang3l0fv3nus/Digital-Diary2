@@ -76,6 +76,8 @@ body {
     color: #e98eb4;
     text-shadow: 2px 2px #ffffff;
     transform: rotate(-12deg);
+    border: 7px dotted #d9dfb9;
+    box-shadow: 0 4px 8px #00000015;
 }
 
 /* NAVIGATION */
@@ -112,6 +114,8 @@ body {
 
 .menu-tape:hover {
     transform: scale(1.05) rotate(0deg);
+    filter: brightness(1.06);
+    box-shadow: 0 6px 12px #00000015;
 }
 
 /* DECORATIONS */
@@ -129,6 +133,8 @@ body {
     font-size: 35px;
     padding: 8px;
     transform: rotate(15deg);
+    border-radius: 50%;
+    box-shadow: 2px 3px 5px #00000012;
 }
 
 .star-one {
@@ -154,21 +160,32 @@ body {
     font-size: 100px;
 }
 
-/* BOTTOM DECORATION */
+/* BOTTOM LACE DECORATION */
 
 .bottom-decoration {
     position: absolute;
-    bottom: -25px;
+    bottom: 0;
     left: 0;
     width: 100%;
-    height: 100px;
-    background-color: #f5f0e9;
-    color: #ffffff;
-    font-size: 60px;
+    height: 85px;
+    background-image: url("images/lace1.png");
+    background-repeat: repeat-x;
+    background-position: bottom center;
+    background-size: auto 85px;
+    background-color: transparent;
     text-align: center;
+    font-size: 60px;
     letter-spacing: 35px;
-    border-radius: 50% 50% 0 0;
-    padding-top: 15px;
+    padding-top: 10px;
+}
+
+/* SOFT FABRIC TAPE EDGES */
+
+.title-tape,
+.menu-tape {
+    box-shadow: 3px 5px 8px #00000012;
+    border: 1px solid #ffffff55;
+    position: relative;
 }
 
 /* MOBILE */
@@ -207,66 +224,11 @@ body {
         font-size: 65px;
         right: 3%;
     }
-
 }
 
-/* SCRAPBOOK DECORATIONS */
-
-/* Lace-inspired bottom border */
-
-.bottom-decoration {
-    background:
-        radial-gradient(circle at 25px 0px, transparent 18px, #f5e9e9 19px) 0 0 / 50px 40px repeat-x,
-        #f5e9e9;
-    border-radius: 0;
-    height: 65px;
-    bottom: 0;
-    padding-top: 10px;
-}
-
-/* Fabric flower button */
-
-.flower-button {
-    border: 7px dotted #d9dfb9;
-    box-shadow: 0 4px 8px #00000015;
-}
-
-/* Soft fabric tape edges */
-
-.title-tape,
-.menu-tape {
-    box-shadow: 3px 5px 8px #00000012;
-    border: 1px solid #ffffff55;
-    position: relative;
-}
-
-/* Hover effect */
-
-.menu-tape:hover {
-    filter: brightness(1.06);
-    box-shadow: 0 6px 12px #00000015;
-}
-
-/* Scrapbook flowers */
-
-.star {
-    border-radius: 50%;
-    box-shadow: 2px 3px 5px #00000012;
-}
-
-/* LACE BORDER */
-
-.bottom-decoration {
-    background-image: url("images/lace1.png");
-    background-repeat: repeat-x;
-    background-position: bottom center;
-    background-size: auto 85px;
-    height: 85px;
-    background-color: transparent;
-    border-radius: 0;
-}
-
-/* MOOD TRACKER */
+/* =========================
+   MOOD TRACKER
+========================= */
 
 .mood-section {
     text-align: center;
@@ -346,12 +308,20 @@ body {
     margin: 35px auto;
 }
 
-/* MEAL TRACKER */
+/* =========================
+   MEAL TRACKER
+========================= */
 
 .meal-section {
     text-align: center;
     margin: 35px auto;
     max-width: 550px;
+    color: #718568;
+}
+
+.meal-section h2,
+.meal-section h3 {
+    color: #718568;
 }
 
 .meal-section textarea {
@@ -364,9 +334,13 @@ body {
     box-sizing: border-box;
     font-family: 'Cormorant Garamond', serif;
     font-size: 17px;
-    color: #70544f;
+    color: #718568;
     background: #fffaf5;
     border: 1px solid #d9b9b2;
+}
+
+.meal-section textarea::placeholder {
+    color: #a1b18b;
 }
 
 #mealDate {
@@ -374,17 +348,17 @@ body {
     font-family: 'Cormorant Garamond', serif;
     background: #fffaf5;
     border: 1px solid #d9b9b2;
-    color: #70544f;
+    color: #718568;
 }
 
 #saveMeal {
     display: block;
     margin: 20px auto;
     padding: 10px 25px;
-    background: #d9b9b2;
+    background: #a1b18b;
     border: none;
     border-radius: 6px;
-    color: #fffaf5;
+    color: white;
     font-family: 'Cormorant Garamond', serif;
     font-size: 17px;
     cursor: pointer;
@@ -393,16 +367,22 @@ body {
 .previous-meals {
     text-align: center;
     margin: 35px auto;
-}
-.meal-section,
-.previous-meals {
     color: #718568;
 }
 
-.meal-section textarea {
+.previous-meals h2 {
     color: #718568;
 }
 
-.meal-card {
+/* MEAL ENTRY CARDS */
+
+.previous-meals .mood-card {
+    color: #718568;
+    background: #fffaf5;
+    border: 1px solid #d9dfb9;
+}
+
+.previous-meals .mood-card h3,
+.previous-meals .mood-card p {
     color: #718568;
 }
