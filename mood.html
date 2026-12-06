@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mood Tracker ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <main class="homepage mood-page">
+
+        <header class="welcome">
+            <div class="title-tape pink-tape">
+                My Mood Tracker
+            </div>
+        </header>
+
+        <section class="mood-section">
+
+            <h2>How are you feeling today? ♡</h2>
+
+            <input type="date" id="moodDate">
+
+            <div class="mood-options">
+
+                <label>
+                    <input type="radio" name="mood" value="Happy">
+                    <span>☀️ Happy</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="mood" value="Calm">
+                    <span>🌷 Calm</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="mood" value="Sad">
+                    <span>☁️ Sad</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="mood" value="Anxious">
+                    <span>🦋 Anxious</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="mood" value="Angry">
+                    <span>🌹 Angry</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="mood" value="Tired">
+                    <span>🌙 Tired</span>
+                </label>
+
+            </div>
+
+            <h3>Write about your day ♡</h3>
+
+            <textarea id="moodNote" placeholder="What's on your mind?"></textarea>
+
+            <button id="saveMood">Save Mood</button>
+
+        </section>
+
+        <section class="previous-moods">
+            <h2>Previous Entries ♡</h2>
+            <div id="moodHistory"></div>
+        </section>
+
+        <a href="index.html" class="menu-tape green-tape">
+            ← Back Home
+        </a>
+
+    </main>
+
+    <script src="mood.js" defer></script>
+
+</body>
+</html>
