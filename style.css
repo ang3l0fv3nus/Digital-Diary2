@@ -387,7 +387,9 @@ body {
     color: #718568;
 }
 
-/* WRITE AN ENTRY PAGE */
+/* =========================
+   WRITE AN ENTRY PAGE
+========================= */
 
 .entry-section {
     max-width: 650px;
@@ -453,6 +455,8 @@ body {
     color: #718568;
 }
 
+/* PREVIOUS DIARY ENTRY CARDS */
+
 .entry-card {
     background: #fffefa;
     border: 1px solid #a1b18b;
@@ -461,4 +465,23 @@ body {
     text-align: left;
     color: #718568;
     white-space: pre-wrap;
+}
+
+.entry-card h3,
+.entry-card p {
+    color: #718568;
+}
+
+.entry-card button {
+    background: #a1b18b;
+    color: white;
+    border: 1px solid #718568;
+    padding: 7px 15px;
+    font-family: 'Cormorant Garamond', serif;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.entry-card button:hover {
+    background: #718568;
 }
