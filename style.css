@@ -265,3 +265,83 @@ body {
     background-color: transparent;
     border-radius: 0;
 }
+
+/* MOOD TRACKER */
+
+.mood-section {
+    text-align: center;
+    margin: 35px auto;
+    max-width: 550px;
+}
+
+.mood-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.mood-options label {
+    cursor: pointer;
+}
+
+.mood-options input {
+    display: none;
+}
+
+.mood-options span {
+    display: block;
+    padding: 12px;
+    background: #f5e6e4;
+    border: 1px solid #d9b9b2;
+    border-radius: 8px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+}
+
+.mood-options input:checked + span {
+    background: #d9b9b2;
+    border: 2px solid #a77d75;
+}
+
+#moodDate,
+#moodNote {
+    font-family: 'Cormorant Garamond', serif;
+    padding: 10px;
+    border: 1px solid #d9b9b2;
+    background: #fffaf5;
+    color: #70544f;
+}
+
+#moodNote {
+    width: 90%;
+    height: 110px;
+    resize: vertical;
+}
+
+#saveMood {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 25px;
+    background: #d9b9b2;
+    border: none;
+    border-radius: 6px;
+    color: #fffaf5;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.mood-card {
+    background: #fffaf5;
+    border: 1px solid #d9b9b2;
+    padding: 15px;
+    margin: 15px auto;
+    max-width: 450px;
+    text-align: left;
+}
+
+.previous-moods {
+    text-align: center;
+    margin: 35px auto;
+}
