@@ -19,7 +19,16 @@ function displayMoods() {
         card.className = "mood-card";
 
         const title = document.createElement("h3");
-        title.textContent = `${entry.mood} ♡`;
+        const moodEmojis = {
+    Happy: "☀️",
+    Calm: "🌷",
+    Sad: "☁️",
+    Anxious: "🦋",
+    Angry: "🌹",
+    Tired: "🌙"
+};
+
+title.textContent = `${moodEmojis[entry.mood]} ${entry.mood} ♡`;
 
         const date = document.createElement("p");
         date.textContent = entry.date;
